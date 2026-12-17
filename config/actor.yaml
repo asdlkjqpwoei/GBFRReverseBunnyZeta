@@ -1,0 +1,34 @@
+id: pl1600
+name: 赛达
+package:
+  character: Zeta
+  texture_prefix: zr
+motion:
+  drivers:
+  - _c40
+  - _c42
+  base_peak: 18284
+  template_sha256: 901ba76bae90ec24093b3dbcc4442c8d1c9d1c700b0b2a1a3c3e7ceda322c955
+albedo:
+  black:
+    '7': pl1600_rb6_veil_b_lod0_albd
+    '8': pl1600_rb4_hose_b_lod0_albd
+    '9': rb4_shoe_b_lod0_albd
+    '10': rb4_satin_b_lod0_albd
+    '11': rb4_satin_b_lod0_albd
+    '12': rb4_gold_lod0_albd
+    '13': pl1600_rb4_skin_lod0_albd
+    '14': rb4_satin_b_lod0_albd
+    '15': pl1600_rb6_veil_b_lod0_albd
+    '16': pl1600_rb4_skin_b_lod0_albd
+  white:
+    '7': pl1600_rb6_veil_w_lod0_albd
+    '8': pl1600_rb4_hose_w_lod0_albd
+    '9': rb4_shoe_w_lod0_albd
+    '10': rb4_satin_w_lod0_albd
+    '11': rb4_ivory_lod0_albd
+    '12': rb4_gold_lod0_albd
+    '13': pl1600_rb4_skin_lod0_albd
+    '14': rb4_ivory_lod0_albd
+    '15': pl1600_rb6_veil_w_lod0_albd
+    '16': pl1600_rb4_skin_w_lod0_albd

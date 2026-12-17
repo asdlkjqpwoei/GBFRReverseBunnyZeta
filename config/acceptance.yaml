@@ -1,0 +1,21 @@
+namePrefix: ReverseBunny
+descriptionPrefix: Reverse Bunny
+gameResources: 85
+materials: 11
+whiteColor: '5'
+lodCount: 4
+textureTiers:
+- 2k
+- 4k
+texturesPerTier: 34
+physicsGroup: 7
+review:
+  frames: [1, 70, 300]
+  angles: [0, 90, 180]
+  previewFaceSuffix: .Face_preview
+  tileWidth: 300
+  tileHeight: 440
+  maxLodBoundsDrift: 0.05
+  cameraCenter: [0.0, 0.0, 0.87]
+  worldHeight: 1.96
+  accentPrefixes: ["03_", "04_", "06_", "08_"]

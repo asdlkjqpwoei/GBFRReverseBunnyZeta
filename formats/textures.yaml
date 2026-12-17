@@ -1,0 +1,408 @@
+2k/pl1600_rb4_gauze_lod0_msk3:
+  header: 516441c467c3761d809ea9bf731026b28ea9889676bbe2236580bafa2e218242
+  bytes: 87556
+  dds_header: fba4a978e70b32e654cfd2d5d8fa66070af46670e22cfdf763264111ec9b7436
+  width: 256
+  height: 256
+2k/pl1600_rb4_gold_lod0_msk3:
+  header: add64e9f7d3e9c01e7ff6c3049ba505f3f9031a9799e78f6fdeca0352790d6b0
+  bytes: 87556
+  dds_header: fba4a978e70b32e654cfd2d5d8fa66070af46670e22cfdf763264111ec9b7436
+  width: 256
+  height: 256
+2k/pl1600_rb4_hose_b_lod0_albd:
+  header: d1124c5edb52ce2f06062635dc0baf248dc3511d6c51cb149585e223cd2df38a
+  bytes: 5592580
+  dds_header: c89e8bd132ba0667a8bef5638a7f3ef234957c066bed6527eb86410800a7c856
+  width: 2048
+  height: 2048
+2k/pl1600_rb4_hose_lod0_msk3:
+  header: de5c54bd44fde70165d1bf77aafa3917a1eb03ef44ef0d35db9c2803a7e9e481
+  bytes: 87556
+  dds_header: fba4a978e70b32e654cfd2d5d8fa66070af46670e22cfdf763264111ec9b7436
+  width: 256
+  height: 256
+2k/pl1600_rb4_hose_w_lod0_albd:
+  header: af69e4f0fb56edf13ab52fe90f35177602d9a23886a200cbf40ab22e1d7d7f7b
+  bytes: 5592580
+  dds_header: c89e8bd132ba0667a8bef5638a7f3ef234957c066bed6527eb86410800a7c856
+  width: 2048
+  height: 2048
+2k/pl1600_rb4_ivory_lod0_msk3:
+  header: 31b1d7948f6d7464764b4fec606f324504747a2bae3196f99bf724352cc7cbaa
+  bytes: 87556
+  dds_header: fba4a978e70b32e654cfd2d5d8fa66070af46670e22cfdf763264111ec9b7436
+  width: 256
+  height: 256
+2k/pl1600_rb4_satin_lod0_msk3:
+  header: c07c39ffa0a0844fc084df3036313f7166322aca3c4ad7baaea83812d13604dd
+  bytes: 87556
+  dds_header: fba4a978e70b32e654cfd2d5d8fa66070af46670e22cfdf763264111ec9b7436
+  width: 256
+  height: 256
+2k/pl1600_rb4_shoe_lod0_msk3:
+  header: 3c899ab310aaa6e5337a534e995eceee9458ae5cda32a410d8459ebf029a25c2
+  bytes: 87556
+  dds_header: fba4a978e70b32e654cfd2d5d8fa66070af46670e22cfdf763264111ec9b7436
+  width: 256
+  height: 256
+2k/pl1600_rb4_skin_b_lod0_albd:
+  header: 7b0808b9b4e9ca6f68e6a9e7209a804230489af2ce9656f7ace1712bd44db3d1
+  bytes: 1398276
+  dds_header: 8a4d6e09a36a7d4a2d5308175e5eb80f7bc33fe1ad12d95bb39e82938319be0c
+  width: 1024
+  height: 1024
+2k/pl1600_rb4_skin_lod0_albd:
+  header: 48ed9ec5d3fe8320d5a7c636f82eb04ffae58172756b7db5a515fd122956ac89
+  bytes: 1398276
+  dds_header: 8a4d6e09a36a7d4a2d5308175e5eb80f7bc33fe1ad12d95bb39e82938319be0c
+  width: 1024
+  height: 1024
+2k/pl1600_rb4_skin_lod0_msk1:
+  header: 86934e8085724591069bf25e0586b4ad59685ca3987fe81706d0f58a40b5db03
+  bytes: 349700
+  dds_header: b4760e81c635ce4a2970e82f6ebd317e6e4c08203f223af160463823f71848d1
+  width: 512
+  height: 512
+2k/pl1600_rb4_skin_lod0_msk2:
+  header: 976e2509d74a098f9bf8a1bdf10c9d6d41d461e2f0dfae8474f4a9c1e447c297
+  bytes: 87556
+  dds_header: fba4a978e70b32e654cfd2d5d8fa66070af46670e22cfdf763264111ec9b7436
+  width: 256
+  height: 256
+2k/pl1600_rb4_skin_lod0_nrml:
+  header: 1d790ac6a345e47ec5a36754485cfeb2701ca9e09fcfe1feaebbd5e059cf6f61
+  bytes: 349680
+  dds_header: e0bf221124be2d5992725be12b339c26e2aaf37a089086882b725504de320385
+  width: 512
+  height: 512
+2k/pl1600_rb4_skin_w_lod0_albd:
+  header: a635a150dd56cf854721437b68670da1821cf402ca677c9c7bc0f63741ce288a
+  bytes: 1398276
+  dds_header: 8a4d6e09a36a7d4a2d5308175e5eb80f7bc33fe1ad12d95bb39e82938319be0c
+  width: 1024
+  height: 1024
+2k/pl1600_rb6_veil_b_lod0_albd:
+  header: c31805dfa15559bf472e0378e21655a661a4daf7b10df7ae8b3e30d148106a2a
+  bytes: 5592580
+  dds_header: c89e8bd132ba0667a8bef5638a7f3ef234957c066bed6527eb86410800a7c856
+  width: 2048
+  height: 2048
+2k/pl1600_rb6_veil_w_lod0_albd:
+  header: 7343e1e66c53e17632fbdf4fa0a513bd1d9636fbfe5efebf4465bd45a92d3a8c
+  bytes: 5592580
+  dds_header: c89e8bd132ba0667a8bef5638a7f3ef234957c066bed6527eb86410800a7c856
+  width: 2048
+  height: 2048
+2k/rb4_gold_lod0_albd:
+  header: 40615b288d6dd83247b4ba5f0099cce73359d26f0f125c6d50ba3eb506f582d1
+  bytes: 87556
+  dds_header: 1b37e6b86d02ccc16c8c91c2457bf398051778cb7eff178571a60e854d4b524e
+  width: 256
+  height: 256
+2k/rb4_gold_lod0_msk1:
+  header: f840992a36d04f5586e62f87453ab54e9b0fa1b396c5660ab773bcbbaeb66098
+  bytes: 87556
+  dds_header: fba4a978e70b32e654cfd2d5d8fa66070af46670e22cfdf763264111ec9b7436
+  width: 256
+  height: 256
+2k/rb4_gold_lod0_nrml:
+  header: 99109031aa138c9fcde34d58398412dfb808e2158b45978c79bb48d2e1060789
+  bytes: 87536
+  dds_header: 8a2e3a495bdf40d9567f105fd868dace12ed65a5dbae7cc5218243f713233fff
+  width: 256
+  height: 256
+2k/rb4_hose_lod0_msk1:
+  header: dad5c156ad2d4551ef1cfb05772ee1d3b59d70493390add0fc3ea25f60a87e7a
+  bytes: 87556
+  dds_header: fba4a978e70b32e654cfd2d5d8fa66070af46670e22cfdf763264111ec9b7436
+  width: 256
+  height: 256
+2k/rb4_hose_lod0_nrml:
+  header: c91593f1812eb3f4a7db31d5ffb938bd624f0e9e7b189d18ba26c89a2c1ed2ec
+  bytes: 1398256
+  dds_header: b4e5f9e6b386b4161518622246870e0bda495d5b2dc2cad48859210b7fefcb81
+  width: 1024
+  height: 1024
+2k/rb4_ivory_lod0_albd:
+  header: b5c22cce8b502254b55245226528ae0186c86284e0b457b51e24642008ba8b4d
+  bytes: 1398276
+  dds_header: 8a4d6e09a36a7d4a2d5308175e5eb80f7bc33fe1ad12d95bb39e82938319be0c
+  width: 1024
+  height: 1024
+2k/rb4_ivory_lod0_msk1:
+  header: 500e55757990454301d37124a9afe585c09f10996a14c10014a4bafd319c4f66
+  bytes: 87556
+  dds_header: fba4a978e70b32e654cfd2d5d8fa66070af46670e22cfdf763264111ec9b7436
+  width: 256
+  height: 256
+2k/rb4_ivory_lod0_nrml:
+  header: e9c7feca0f72b70fa7aed6f400c9167d6f318749317aac31ce4433f4257bdd90
+  bytes: 1398256
+  dds_header: b4e5f9e6b386b4161518622246870e0bda495d5b2dc2cad48859210b7fefcb81
+  width: 1024
+  height: 1024
+2k/rb4_satin_b_lod0_albd:
+  header: 2c44de3102293214e54b21fe9f790af6f1129db3326400523ef286b7de33b940
+  bytes: 1398276
+  dds_header: 8a4d6e09a36a7d4a2d5308175e5eb80f7bc33fe1ad12d95bb39e82938319be0c
+  width: 1024
+  height: 1024
+2k/rb4_satin_lod0_msk1:
+  header: 3277a61d5ae84de6250ea4ab3bab2fd7ec3f76192ea8f898997de6f2394f978f
+  bytes: 87556
+  dds_header: fba4a978e70b32e654cfd2d5d8fa66070af46670e22cfdf763264111ec9b7436
+  width: 256
+  height: 256
+2k/rb4_satin_lod0_nrml:
+  header: 8f2998dd4fb3843c183c05234d2e2bf570ba535a929e775eaa5f5c3b76b8fea7
+  bytes: 1398256
+  dds_header: b4e5f9e6b386b4161518622246870e0bda495d5b2dc2cad48859210b7fefcb81
+  width: 1024
+  height: 1024
+2k/rb4_satin_w_lod0_albd:
+  header: 8ab6d3b85b5a493abd17fd50753b3b9b81a5fa282bca3615eecae124a7221b31
+  bytes: 1398276
+  dds_header: 8a4d6e09a36a7d4a2d5308175e5eb80f7bc33fe1ad12d95bb39e82938319be0c
+  width: 1024
+  height: 1024
+2k/rb4_shoe_b_lod0_albd:
+  header: c6b53a98d307802ecc2ad4d36310bbc808538b9f32bf9cfb2f46f0c489d2ffa0
+  bytes: 349700
+  dds_header: 73736d6e636a7efae7f439fac357c14d7ce5021bc1e7f3af58a11fa91efc160d
+  width: 512
+  height: 512
+2k/rb4_shoe_lod0_msk1:
+  header: 2c94665062dad0515219166f10dd4d3074194084b63e1f8b945dff62e718fc54
+  bytes: 87556
+  dds_header: fba4a978e70b32e654cfd2d5d8fa66070af46670e22cfdf763264111ec9b7436
+  width: 256
+  height: 256
+2k/rb4_shoe_lod0_nrml:
+  header: b0993a6c9dee9a1aba60196dfbef53cbea39eefab3f07e10c0812423eeaa1a77
+  bytes: 349680
+  dds_header: e0bf221124be2d5992725be12b339c26e2aaf37a089086882b725504de320385
+  width: 512
+  height: 512
+2k/rb4_shoe_w_lod0_albd:
+  header: edc2253e09ea8142fb7586dff31f9e3dcd1932f58daef297dd55a99afb0ec351
+  bytes: 349700
+  dds_header: 73736d6e636a7efae7f439fac357c14d7ce5021bc1e7f3af58a11fa91efc160d
+  width: 512
+  height: 512
+2k/rb5_panel_lod0_msk1:
+  header: b9e07f61f9a8eb4fc206f0e5045ae491fc58f03fb3a06fbe0c4f7d78c34089f4
+  bytes: 87556
+  dds_header: fba4a978e70b32e654cfd2d5d8fa66070af46670e22cfdf763264111ec9b7436
+  width: 256
+  height: 256
+2k/rb5_panel_lod0_nrml:
+  header: 2d0027a535c72869d52ed2b865485da05375da960298b75280fd5087a9380e25
+  bytes: 1398256
+  dds_header: b4e5f9e6b386b4161518622246870e0bda495d5b2dc2cad48859210b7fefcb81
+  width: 1024
+  height: 1024
+4k/pl1600_rb4_gauze_lod0_msk3:
+  header: 6c8168b27780c93c46e959ad4643515ee09909523355e5c832296adb157c0974
+  bytes: 349700
+  dds_header: b4760e81c635ce4a2970e82f6ebd317e6e4c08203f223af160463823f71848d1
+  width: 512
+  height: 512
+4k/pl1600_rb4_gold_lod0_msk3:
+  header: b4e070e728e366013ff6f4e0b364073826b8fb76099a827b23ed140fb1182017
+  bytes: 349700
+  dds_header: b4760e81c635ce4a2970e82f6ebd317e6e4c08203f223af160463823f71848d1
+  width: 512
+  height: 512
+4k/pl1600_rb4_hose_b_lod0_albd:
+  header: b87137929d84279bd196614026b7eed540feac4f9f9ab3d098aff0c94b3f3410
+  bytes: 22369796
+  dds_header: 47acc4aa98b546ab36e83b96f03da6bba18596a4d37d8253b9f90c92afe787cc
+  width: 4096
+  height: 4096
+4k/pl1600_rb4_hose_lod0_msk3:
+  header: 7df2b94047290bc2acd0330288c26d6df35dcb3a121347c7b125dbb46b766a34
+  bytes: 349700
+  dds_header: b4760e81c635ce4a2970e82f6ebd317e6e4c08203f223af160463823f71848d1
+  width: 512
+  height: 512
+4k/pl1600_rb4_hose_w_lod0_albd:
+  header: 1cb0bd3c21d90e96dbe2cef5dd5c53720f26c79c6b9cbbdfe25c428df1e117dd
+  bytes: 22369796
+  dds_header: 47acc4aa98b546ab36e83b96f03da6bba18596a4d37d8253b9f90c92afe787cc
+  width: 4096
+  height: 4096
+4k/pl1600_rb4_ivory_lod0_msk3:
+  header: da93830ddc92ffdcaef0324b0678abe890490b569d0b286f26a2d030bd234f91
+  bytes: 349700
+  dds_header: b4760e81c635ce4a2970e82f6ebd317e6e4c08203f223af160463823f71848d1
+  width: 512
+  height: 512
+4k/pl1600_rb4_satin_lod0_msk3:
+  header: 3dd3ee0cda6eb39e3582e965b24d022ed4b71750c1d12c36bfc4136913ad7c21
+  bytes: 349700
+  dds_header: b4760e81c635ce4a2970e82f6ebd317e6e4c08203f223af160463823f71848d1
+  width: 512
+  height: 512
+4k/pl1600_rb4_shoe_lod0_msk3:
+  header: 1d4ec34093c2e374c57ba5b5b33692ef4c3533c1d0cbc9e07db672bfb8065210
+  bytes: 349700
+  dds_header: b4760e81c635ce4a2970e82f6ebd317e6e4c08203f223af160463823f71848d1
+  width: 512
+  height: 512
+4k/pl1600_rb4_skin_b_lod0_albd:
+  header: 11c26f368ffa93fc5a049bd2535e687e6a3030cd570557b8c00376596b9f708c
+  bytes: 5592580
+  dds_header: c89e8bd132ba0667a8bef5638a7f3ef234957c066bed6527eb86410800a7c856
+  width: 2048
+  height: 2048
+4k/pl1600_rb4_skin_lod0_albd:
+  header: 164660c1decca0245626d260ccc8760bae89383eb38f4181fdfddcac954381d7
+  bytes: 5592580
+  dds_header: c89e8bd132ba0667a8bef5638a7f3ef234957c066bed6527eb86410800a7c856
+  width: 2048
+  height: 2048
+4k/pl1600_rb4_skin_lod0_msk1:
+  header: c1c5659cae919ad8d3a198abd0b6a4d92ad316a04c62e5363a22a16f421e568b
+  bytes: 1398276
+  dds_header: 1eb39af0c14cd1869be2a1d6942c94054bad5be820fca95c5e89a66acf6e6384
+  width: 1024
+  height: 1024
+4k/pl1600_rb4_skin_lod0_msk2:
+  header: 688a93f9f6cbee2b033f116ffa3c8a144b478498470253d6b5794c4ae059a428
+  bytes: 349700
+  dds_header: b4760e81c635ce4a2970e82f6ebd317e6e4c08203f223af160463823f71848d1
+  width: 512
+  height: 512
+4k/pl1600_rb4_skin_lod0_nrml:
+  header: 7ea142bc06b5220230fdb648ba189f00c7c8c0cc621234d615f40459e3b9c5c7
+  bytes: 1398256
+  dds_header: b4e5f9e6b386b4161518622246870e0bda495d5b2dc2cad48859210b7fefcb81
+  width: 1024
+  height: 1024
+4k/pl1600_rb4_skin_w_lod0_albd:
+  header: 5dad9f2112abd5b897db83e5a2208cc3dba5ea269a1341bb93e990cd8128b521
+  bytes: 5592580
+  dds_header: c89e8bd132ba0667a8bef5638a7f3ef234957c066bed6527eb86410800a7c856
+  width: 2048
+  height: 2048
+4k/pl1600_rb6_veil_b_lod0_albd:
+  header: 3af08885910ee7878bceedb7427c59c59d7815a0f4daec145ad29d34b9c1a3e6
+  bytes: 22369796
+  dds_header: 47acc4aa98b546ab36e83b96f03da6bba18596a4d37d8253b9f90c92afe787cc
+  width: 4096
+  height: 4096
+4k/pl1600_rb6_veil_w_lod0_albd:
+  header: 5997955cb05ad0a06926e486ee4f29c9937134d3ba19b512864a83176e65c548
+  bytes: 22369796
+  dds_header: 47acc4aa98b546ab36e83b96f03da6bba18596a4d37d8253b9f90c92afe787cc
+  width: 4096
+  height: 4096
+4k/rb4_gold_lod0_albd:
+  header: 4047080bd24e83e1902fac147aa0d3ec39d39d290baa99a513dd85bc91b4e3f3
+  bytes: 349700
+  dds_header: 73736d6e636a7efae7f439fac357c14d7ce5021bc1e7f3af58a11fa91efc160d
+  width: 512
+  height: 512
+4k/rb4_gold_lod0_msk1:
+  header: 5b53ef942cd2e402ea1ad9adbc3e77d4b1087bf235c6f16d6d80bfbfbf716419
+  bytes: 349700
+  dds_header: b4760e81c635ce4a2970e82f6ebd317e6e4c08203f223af160463823f71848d1
+  width: 512
+  height: 512
+4k/rb4_gold_lod0_nrml:
+  header: 621b402baebf69daa70362d89effb9651d8c4239fb32be3e5a96bf7a7875d6c7
+  bytes: 349680
+  dds_header: e0bf221124be2d5992725be12b339c26e2aaf37a089086882b725504de320385
+  width: 512
+  height: 512
+4k/rb4_hose_lod0_msk1:
+  header: 5046f53b3cb9bc384421ff9c07e4546e469eeced3bac6920a81aa5918f535695
+  bytes: 349700
+  dds_header: b4760e81c635ce4a2970e82f6ebd317e6e4c08203f223af160463823f71848d1
+  width: 512
+  height: 512
+4k/rb4_hose_lod0_nrml:
+  header: daa9bccbc0b85f3e2510c94c9e68fe5aef809f7ac311e66d8864e50c4d458d38
+  bytes: 5592560
+  dds_header: 9f5ba939ffaa2c94ab8259e91a2375c207ba6204dc4bedeb520c03e6ee738ced
+  width: 2048
+  height: 2048
+4k/rb4_ivory_lod0_albd:
+  header: 54d8ebd56f21e701e99ef0e4b046a5255d7b889ae13bdb3b37944206e9960877
+  bytes: 5592580
+  dds_header: c89e8bd132ba0667a8bef5638a7f3ef234957c066bed6527eb86410800a7c856
+  width: 2048
+  height: 2048
+4k/rb4_ivory_lod0_msk1:
+  header: 7c059aaa19348e534605ac83853375573b32f31048aa4332c2e0fcceed74731b
+  bytes: 349700
+  dds_header: b4760e81c635ce4a2970e82f6ebd317e6e4c08203f223af160463823f71848d1
+  width: 512
+  height: 512
+4k/rb4_ivory_lod0_nrml:
+  header: 25d8fe7593ba04502fb464430a1885ab5fbe7a618d78afd323100a8e99b3de68
+  bytes: 5592560
+  dds_header: 9f5ba939ffaa2c94ab8259e91a2375c207ba6204dc4bedeb520c03e6ee738ced
+  width: 2048
+  height: 2048
+4k/rb4_satin_b_lod0_albd:
+  header: 1ccb1c6c19c99dca97eff8d2c31d734fe42b168edf905aa4ed5120557510b93f
+  bytes: 5592580
+  dds_header: c89e8bd132ba0667a8bef5638a7f3ef234957c066bed6527eb86410800a7c856
+  width: 2048
+  height: 2048
+4k/rb4_satin_lod0_msk1:
+  header: f05355022ebec72be3cdf52df45324f9172289a6e3ce759be44714288de63fba
+  bytes: 349700
+  dds_header: b4760e81c635ce4a2970e82f6ebd317e6e4c08203f223af160463823f71848d1
+  width: 512
+  height: 512
+4k/rb4_satin_lod0_nrml:
+  header: 91f7b6995ac779c94f7d6513583f6df77e9e2ec3de06219937b9bd7e2a55aa63
+  bytes: 5592560
+  dds_header: 9f5ba939ffaa2c94ab8259e91a2375c207ba6204dc4bedeb520c03e6ee738ced
+  width: 2048
+  height: 2048
+4k/rb4_satin_w_lod0_albd:
+  header: 27c961ebba370160a4ee2b4f2bae5d6830ea8158381e79994b1fdbfa16e9b211
+  bytes: 5592580
+  dds_header: c89e8bd132ba0667a8bef5638a7f3ef234957c066bed6527eb86410800a7c856
+  width: 2048
+  height: 2048
+4k/rb4_shoe_b_lod0_albd:
+  header: 174c6a328ca8daa680b319ca11aa89bd29dbb3e98f0ce2f8f304d9bea7971188
+  bytes: 1398276
+  dds_header: 8a4d6e09a36a7d4a2d5308175e5eb80f7bc33fe1ad12d95bb39e82938319be0c
+  width: 1024
+  height: 1024
+4k/rb4_shoe_lod0_msk1:
+  header: ca24194bad7e03b1547ca84bd51a168f5891722f4bb8a5421111ea61445454f7
+  bytes: 349700
+  dds_header: b4760e81c635ce4a2970e82f6ebd317e6e4c08203f223af160463823f71848d1
+  width: 512
+  height: 512
+4k/rb4_shoe_lod0_nrml:
+  header: 9c1c0de576e9d6f5ebb30257de38c351829bf0c90d3034a3f2a2a19e1091b1de
+  bytes: 1398256
+  dds_header: b4e5f9e6b386b4161518622246870e0bda495d5b2dc2cad48859210b7fefcb81
+  width: 1024
+  height: 1024
+4k/rb4_shoe_w_lod0_albd:
+  header: 43ba1cf4310e59fb90d08340daee1e527a2c989b57e488887a8f807babff458e
+  bytes: 1398276
+  dds_header: 8a4d6e09a36a7d4a2d5308175e5eb80f7bc33fe1ad12d95bb39e82938319be0c
+  width: 1024
+  height: 1024
+4k/rb5_panel_lod0_msk1:
+  header: 28c0cfc69c4e95e10b559459092af403b49c16d5abbe8b3e4f2b1556dc849bdc
+  bytes: 349700
+  dds_header: b4760e81c635ce4a2970e82f6ebd317e6e4c08203f223af160463823f71848d1
+  width: 512
+  height: 512
+4k/rb5_panel_lod0_nrml:
+  header: af0d323c811f9b931a94281fe466ba6090537a0934d2bc39c137bd9a376f2d6d
+  bytes: 5592560
+  dds_header: 9f5ba939ffaa2c94ab8259e91a2375c207ba6204dc4bedeb520c03e6ee738ced
+  width: 2048
+  height: 2048

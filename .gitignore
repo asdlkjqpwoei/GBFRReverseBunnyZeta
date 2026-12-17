@@ -1,0 +1,23 @@
+# Build products and machine-local notes
+/dist/
+/out/
+/.local/
+/build/
+*.blend[0-9]*
+*.blend@
+*.log
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Local audit attachments and historical material. Never stage game saves or previous loader profiles.
+/M[0-9]*/
+*.dat
+*.original.json
+*.test.json
+/archives/
+/private/
+/Notice.md
+/docs/

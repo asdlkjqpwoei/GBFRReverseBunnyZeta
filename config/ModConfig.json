@@ -1,0 +1,18 @@
+{
+  "ModName": "ReverseBunnyZeta",
+  "ModVersion": "1.0.0",
+  "ModAuthor": "Assassin",
+  "ModDll": "",
+  "ModIcon": "",
+  "IsLibrary": false,
+  "IsUniversalMod": false,
+  "ModDependencies": [
+    "gbfrelink.utility.manager"
+  ],
+  "OptionalDependencies": [],
+  "SupportedAppId": [
+    "granblue_fantasy_relink.exe"
+  ],
+  "ModId": "gbfr.reversebunny.zeta",
+  "ModDescription": "Reverse Bunny Zeta"
+}

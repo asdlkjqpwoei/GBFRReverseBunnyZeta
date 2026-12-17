@@ -1,0 +1,37 @@
+default: clp1
+m6:
+  scene_sha256: 4209c3688fb74e03a938e693057de8528a3fb00dee39a4ed9567b3a4ffaec5c2
+  models:
+    GBFR/data/model/pl/pl1600/pl1600.minfo: 2743e12ee9367377b201e579b8b48ee43b92446094254e6317268cae33f3b052
+    GBFR/data/model_streaming/lod0/pl1600.mmesh: 3adada3445228b3e5d86b98d478bf9b2c650d836290d64e461d0aa5b14a9e70b
+    GBFR/data/model_streaming/lod1/pl1600.mmesh: 9e4814501ddb6ef7dc210c628d53d729a973e8a566525e8dbcc18bc32dbbf117
+    GBFR/data/model_streaming/lod2/pl1600.mmesh: cb86be31b83904c69df3682b568dc190e0c60c5dcaae42e7bb9694f3f1310e69
+    GBFR/data/model_streaming/lod3/pl1600.mmesh: bdaba2e7aff304f49dc46fe7dc251a450030ffb9541fff5ee6da3fd1d89a1ea6
+profiles:
+  control:
+    settings: {}
+    sha256: 901ba76bae90ec24093b3dbcc4442c8d1c9d1c700b0b2a1a3c3e7ceda322c955
+  clp1:
+    settings:
+      header:
+        airResistance_: 0.95
+        localGravityRate_: 0.07
+        localGravityBlendFlg_: 1
+        localGravityBlendRate_: 0.35
+        moveSpdRate_: 1.0
+      joint:
+        rotLimit: 0.461799
+        weight_: 2.0
+    sha256: 44f5f45cbd8a6f021fe9bf980192fa0b7e8821fc33ddf2483317057a9272fcdb
+  clp2:
+    settings:
+      header:
+        airResistance_: 0.95
+        localGravityRate_: 0.06
+        localGravityBlendFlg_: 1
+        localGravityBlendRate_: 0.5
+        moveSpdRate_: 1.0
+      joint:
+        rotLimit: 0.761799
+        weight_: 2.0
+    sha256: ce8df55939176e932801b1a16078a09a1ed9881bae54e6cf904222e4647a4754
